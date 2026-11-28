@@ -5,7 +5,7 @@ There is no source code here. Only the installer, so players have one permanent 
 
 ## Latest version
 
-**0.6.2** — see the [Releases](../../releases/latest) page.
+**0.6.3** — see the [Releases](../../releases/latest) page.
 
 ## How to install
 
@@ -13,6 +13,7 @@ There is no source code here. Only the installer, so players have one permanent 
 2. Run it. Windows may show "unknown publisher" — click **More info → Run anyway**.
    The installer is not code-signed yet.
 3. It installs to your user folder and creates a desktop shortcut.
+4. The first launch can take up to a minute: the hosted server sleeps when idle, and the client retries while it wakes up. Don't close it during that wait.
 
 ## What the app does
 
@@ -29,7 +30,7 @@ your match archive, badges, and forum.
 Every release ships a `.sha256` file next to the installer. To check on Windows:
 
 ```
-certutil -hashfile Happy-Pony-Arena-Setup-0.6.1.exe SHA256
+certutil -hashfile Happy-Pony-Arena-Setup-0.6.3.exe SHA256
 ```
 
 The output must match the value in the `.sha256` file.
