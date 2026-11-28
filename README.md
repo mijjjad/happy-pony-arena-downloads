@@ -5,7 +5,7 @@ There is no source code here. Only the installer, so players have one permanent 
 
 ## Latest version
 
-**0.6.1** — see the [Releases](../../releases/latest) page.
+**0.6.2** — see the [Releases](../../releases/latest) page.
 
 ## How to install
 
